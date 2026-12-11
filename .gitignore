@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+*.tar.gz
+*.pt
+*.pth
+*.h5
+*.bin
+*.safetensors
+*.so
